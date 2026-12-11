@@ -1,0 +1,4 @@
+# Local development: copy this file to .dev.vars (git-ignored) and fill in real values.
+BETTER_AUTH_SECRET=replace-with-a-long-random-value-npx-auth-secret
+# Neon connection string for the step-05-dev branch (Neon console: Connect, pooled off).
+DATABASE_URL=postgresql://USER:PASSWORD@HOST/neondb?sslmode=verify-full
