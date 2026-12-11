@@ -2,7 +2,7 @@
 
 **Live MCP URL:** https://learn-mcp-step-04.syedagulzarbano.workers.dev/mcp
 
-**Project defence video:** _Link coming soon. I will add it here after recording._
+**Project defence video:** https://drive.google.com/file/d/1m5bNHZtd6jF31T0wufRjBXckQbXqRrb8/view?usp=sharing
 
 ## What I built
 
